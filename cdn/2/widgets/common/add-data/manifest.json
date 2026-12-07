@@ -1,0 +1,99 @@
+{
+  "name": "add-data",
+  "label": "Add Data",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "This is the widget which allows you to add data by searching for layers in ArcGIS content, entering URLs, or uploading local files.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "defaultSize": {
+    "width": 400,
+    "height": 400
+  },
+  "publishMessages": [
+    "DATA_SOURCES_CHANGE"
+  ],
+  "excludeDataActions": [
+    "arcgis-map.showOnMap",
+    "arcgis-map.showPopup",
+    "arcgis-map.addMarker",
+    "elevation-profile.*",
+    "table.viewInTable",
+    "directions.PlanRoute",
+    "relatedData"
+  ],
+  "properties": {
+    "canConsumeDataAction": true,
+    "coverLayoutBackground": true
+  },
+  "extensions": [
+    {
+      "name": "builderOperations",
+      "point": "BUILDER_OPERATIONS",
+      "uri": "tools/builder-operations"
+    }
+  ],
+  "humanInput": {
+    "uri": "runtime/ai-renderer",
+    "description": "Show an interactive URL-type selector and, for WFS, WMS, or WMTS, the same service-layer selector used by Add Data before creating a runtime data source."
+  },
+  "aiActions": {
+    "uri": "runtime/ai-actions/add-data-ai-actions",
+    "description": "Create and manage additional runtime data sources and entries in this Add Data widget. Use this widget when the user wants to search for a previously unavailable portal item, add one by exact item ID, or add external data by URL as extra runtime data. For a compound request such as finding a feature layer and adding it to a map, first use searchAndAddData to make the selected portal item available as a runtime data source, then use the Map widget's addToMap action. Use addToMap directly when the requested data source already exists. Portal searches open a blank item selector where the user enters search terms and selects one matching item. When a URL is supplied, call addDataByUrl immediately; the action opens the URL-type selector in chat and waits for the user's choice. WFS, WMS, and WMTS then open the matching service-layer selector. These actions do not add or remove map layers, change layer visibility, or otherwise manipulate a map. Actions honor the widget's enabled add methods and renaming setting."
+  },
+  "configAIActions": {
+    "uri": "setting/ai-actions/config-ai-actions",
+    "actions": [
+      {
+        "name": "configAddDataWidget",
+        "description": "Configure the visible settings of the Add Data widget, including add methods, search tabs and data types, renaming, export, and the empty-list message.",
+        "type": "CONFIG_WIDGET"
+      }
+    ],
+    "description": "Configure the Add Data widget. Uncheck search tabs without removing them; remove a curated tab only when explicitly requested."
+  },
+  "translatedLocales": [
+    "en",
+    "ar",
+    "bg",
+    "bs",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "he",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "no",
+    "nl",
+    "pl",
+    "pt-br",
+    "pt-pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "zh-cn",
+    "uk",
+    "vi",
+    "zh-hk",
+    "zh-tw"
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "name": "list",
+  "label": "List",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "A widget to display data in a list view.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "publishMessages": [
+    "DATA_RECORDS_SELECTION_CHANGE",
+    "DATA_SOURCE_FILTER_CHANGE"
+  ],
+  "defaultSize": {
+    "width": 620,
+    "height": 275
+  },
+  "properties": {
+    "hasEmbeddedLayout": true,
+    "lockChildren": true,
+    "flipIcon": true,
+    "canConsumeDataAction": true,
+    "canProvideRepeatDataSource": true,
+    "showDescription": true,
+    "hasBuilderSupportModule": true,
+    "hasGuide": true,
+    "guideType": "PROGRAM"
+  },
+  "excludeDataActions": [
+    "arcgis-map.addToMap"
+  ],
+  "extensions": [
+    {
+      "name": "appConfigOperations",
+      "point": "APP_CONFIG_OPERATIONS",
+      "uri": "tools/app-config-operations"
+    },
+    {
+      "name": "builderOperations",
+      "point": "BUILDER_OPERATIONS",
+      "uri": "tools/builder-operations"
+    }
+  ],
+  "configAIActions": {
+    "uri": "setting/ai-actions/config-ai-actions",
+    "actions": [
+      {
+        "name": "selectDataSource",
+        "description": "Select the feature layer or table data source that provides records for the List widget. Selecting a new data source replaces the current one.",
+        "type": "SELECT_DATA_SOURCE"
+      },
+      {
+        "name": "configListWidget",
+        "description": "Configure List widget templates, empty-template behavior, layout, scrolling or multiple-page pagination, scroll bars, scroll steps, data tools, linking, and card states. Use this action for requests such as scrolling pagination, showing a scroll bar, or scrolling a specified number of records at a time. New List widgets use Row template 1 by default.",
+        "type": "CONFIG_WIDGET"
+      },
+      {
+        "name": "listListTemplates",
+        "isReadOnly": true,
+        "description": "List the available List widget templates using their display titles.",
+        "type": "AI_ACTION"
+      }
+    ],
+    "description": "Configure the List widget, including template, layout, paging, data tools, linking, and card states."
+  },
+  "layouts": [
+    {
+      "name": "DEFAULT",
+      "label": "Default",
+      "type": "FIXED"
+    },
+    {
+      "name": "SELECTED",
+      "label": "Selected",
+      "type": "FIXED"
+    },
+    {
+      "name": "HOVER",
+      "label": "Hover",
+      "type": "FIXED"
+    }
+  ],
+  "translatedLocales": [
+    "en",
+    "ar",
+    "bg",
+    "bs",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "he",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "no",
+    "nl",
+    "pl",
+    "pt-br",
+    "pt-pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "zh-cn",
+    "uk",
+    "vi",
+    "zh-hk",
+    "zh-tw"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "name": "coordinates",
+  "label": "Coordinates",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "A widget to obtain coordinates from the map or scene.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "defaultSize": {
+    "width": 242,
+    "height": 140
+  },
+  "properties": {
+    "hasSettingPage": true,
+    "defaultInControllerUx": "offPanel"
+  },
+  "aiActions": {
+    "uri": "runtime/ai-actions/coordinates-ai-actions",
+    "description": "Return coordinates for one or more point features, a named place, address, or known point in Chat, or explicitly switch the Coordinates widget's coordinate system.",
+    "actions": [
+      {
+        "name": "showCoordinates",
+        "label": "Show coordinates",
+        "supportRunInHidden": true,
+        "isReadOnly": true,
+        "description": "Return formatted coordinates for one or more point features, a named place or address, or a known point. Provide exactly one input: dataSourceIds, place, or point with x, y, and an optional spatial reference. Use the requested configured coordinate system, or the first configured system by default. For dataSourceIds, return a point data source ID rather than inline coordinates, retaining every valid point, source data source and record IDs, target WKID, formatted coordinateResult, and displayUnit as attributes. For place or point, return coordinates in a Chat message. Keep numeric x and y in the target WKID's native units.",
+        "useContext": [
+          "DATA_SOURCE"
+        ],
+        "supportDataSourceTypes": [
+          "FEATURE_LAYER"
+        ]
+      },
+      {
+        "name": "changeCoordinateSystem",
+        "label": "Change coordinate system",
+        "description": "Change the coordinate system currently active in the Coordinates widget without displaying a new point. For a named, WKID, or ordinal request, choose the matching configured item from the coordinateSystems context."
+      }
+    ]
+  },
+  "configAIActions": {
+    "uri": "setting/ai-actions/config-ai-actions",
+    "actions": [
+      {
+        "name": "selectMapWidget",
+        "description": "Select the map widget used by the coordinates widget",
+        "type": "SELECT_MAP"
+      },
+      {
+        "name": "configCoordinatesWidget",
+        "description": "Config the coordinates widget",
+        "type": "CONFIG_WIDGET"
+      }
+    ],
+    "description": "Configure the Coordinates widget and select its map dependency."
+  },
+  "extensions": [
+    {
+      "name": "builderOperations",
+      "point": "BUILDER_OPERATIONS",
+      "uri": "tools/builder-operations"
+    }
+  ],
+  "translatedLocales": [
+    "en",
+    "ar",
+    "bg",
+    "bs",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "he",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "no",
+    "nl",
+    "pl",
+    "pt-br",
+    "pt-pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "zh-cn",
+    "uk",
+    "vi",
+    "zh-hk",
+    "zh-tw"
+  ],
+  "dependency": "jimu-arcgis"
+}

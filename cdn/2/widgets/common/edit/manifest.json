@@ -1,0 +1,111 @@
+{
+  "name": "edit",
+  "label": "Edit",
+  "type": "widget",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "This is the widget ...",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "messageActions": [],
+  "defaultSize": {
+    "width": 400,
+    "height": 400
+  },
+  "properties": {
+    "coverLayoutBackground": true,
+    "needHiddenState": true
+  },
+  "dataActions": [
+    {
+      "name": "edit",
+      "label": "Edit",
+      "uri": "data-actions/edit",
+      "icon": "runtime/assets/icon.svg"
+    }
+  ],
+  "configAIActions": {
+    "uri": "setting/ai-actions/config-ai-actions",
+    "actions": [
+      {
+        "name": "selectDataSource",
+        "type": "SELECT_DATA_SOURCE",
+        "description": "Select editable data sources, change the Edit widget to ATTRIBUTE(Attribute only) mode, and update editable data sources and their fields, field visibility, field editability, and editing capabilities."
+      },
+      {
+        "name": "selectMapWidget",
+        "type": "SELECT_MAP",
+        "description": "Select a Map widget in the app, change the Edit widget to GEOMETRY(Interact with a Map widget) mode, and incrementally update editable layers by Jimu map view and default snapping layers. Layer settings include editable layers and their fields, field visibility, field editability, and editing capabilities."
+      },
+      {
+        "name": "configEditWidget",
+        "type": "CONFIG_WIDGET",
+        "description": "Configure only widget-level non-data settings in the Edit widget's current mode: description, no-data message, batch editing, snapping, tooltips, labels, template filter, related records, live data editing, reshape mode, or advanced editing(split, merge and copy&paste)."
+      }
+    ],
+    "description": "Configure Edit widget. The current editMode is provided in the widget configuration context. If the user explicitly requests a mode, use selectDataSource for ATTRIBUTE(Attribute only) or selectMapWidget for GEOMETRY(Interact with a Map widget). If the user does not explicitly request a mode change, but want to add or update data sources or layers, preserve the current editMode: use selectDataSource when it is ATTRIBUTE and selectMapWidget when it is GEOMETRY. Use configEditWidget only for non-data settings in the current mode."
+  },
+  "extensions": [
+    {
+      "name": "appConfigOperations",
+      "point": "APP_CONFIG_OPERATIONS",
+      "uri": "tools/app-config-operations"
+    },
+    {
+      "name": "builderOperations",
+      "point": "BUILDER_OPERATIONS",
+      "uri": "tools/builder-operations"
+    },
+    {
+      "name": "reduxActionInterceptor",
+      "point": "REDUX_ACTION_INTERCEPTOR",
+      "uri": "tools/redux-action-interceptor"
+    }
+  ],
+  "translatedLocales": [
+    "en",
+    "ar",
+    "bg",
+    "bs",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "he",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "no",
+    "nl",
+    "pl",
+    "pt-br",
+    "pt-pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "zh-cn",
+    "uk",
+    "vi",
+    "zh-hk",
+    "zh-tw"
+  ]
+}

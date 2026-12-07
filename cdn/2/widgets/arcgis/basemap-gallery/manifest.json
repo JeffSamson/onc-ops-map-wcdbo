@@ -1,0 +1,91 @@
+{
+  "name": "basemap-gallery",
+  "label": "Basemap Gallery",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "A basemap gallery widget.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "defaultSize": {
+    "width": 320,
+    "height": 400
+  },
+  "properties": {
+    "coverLayoutBackground": true
+  },
+  "dependency": "jimu-arcgis",
+  "extensions": [
+    {
+      "name": "appConfigOperations",
+      "point": "APP_CONFIG_OPERATIONS",
+      "uri": "tools/app-config-operations"
+    },
+    {
+      "name": "builderOperations",
+      "point": "BUILDER_OPERATIONS",
+      "uri": "tools/builder-operations"
+    }
+  ],
+  "aiActions": {
+    "uri": "runtime/ai-actions/ai-actions",
+    "description": "Provide basemap gallery actions for basemap gallery widget, including get basemaps, switch basemap, etc.",
+    "actions": [
+      {
+        "name": "getBasemaps",
+        "isReadOnly": true,
+        "label": "Get basemaps",
+        "description": "Get the available basemaps and return multiple basemap candidates with ids, titles, tags, and descriptions. This action only retrieves basemap options and never switches or changes the map basemap. For any user request to change, switch, or set the map basemap, selecting only this action is incomplete and invalid. After choosing the best matching returned candidate by title, tags, or description, switchBasemap must be called with that exact candidate id before reporting that the basemap changed."
+      },
+      {
+        "name": "switchBasemap",
+        "label": "Switch basemap",
+        "undoName": "undoSwitchBasemap",
+        "description": "Change the basemap using an exact basemap id. This is the action that must be called when the user asks to change, switch, or set the basemap of Basemap Gallery widget. The required id parameter must be one of the basemap ids returned by getBasemaps or already available in completed basemap-candidate results; do not pass natural-language style requests as the id. Choose the best matching returned basemap by title, tags, or description, then pass only that exact id to this action. Do not report that the basemap has been changed unless this action completes successfully in the current request."
+      }
+    ]
+  },
+  "translatedLocales": [
+    "en",
+    "ar",
+    "bg",
+    "bs",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "he",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "no",
+    "nl",
+    "pl",
+    "pt-br",
+    "pt-pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "zh-cn",
+    "uk",
+    "vi",
+    "zh-hk",
+    "zh-tw"
+  ]
+}

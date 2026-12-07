@@ -1,0 +1,88 @@
+{
+  "name": "legend",
+  "label": "Legend",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "This is the widget used in developer guide",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "publishMessages": [],
+  "messageActions": [],
+  "defaultSize": {
+    "width": 400,
+    "height": 400
+  },
+  "properties": {
+    "coverLayoutBackground": true,
+    "flipIcon": true
+  },
+  "configAIActions": {
+    "uri": "setting/ai-actions/config-ai-actions",
+    "description": "Config the legend widget.",
+    "actions": [
+      {
+        "name": "selectMapWidget",
+        "description": "Select the map widget used by the legend widget",
+        "type": "SELECT_MAP"
+      },
+      {
+        "name": "configLegendWidget",
+        "description": "Config the legend widget",
+        "type": "CONFIG_WIDGET"
+      }
+    ]
+  },
+  "aiRenderer": {
+    "uri": "runtime/ai-renderer",
+    "useContext": [
+      "MAP_WIDGET",
+      "DATA_SOURCE"
+    ],
+    "description": "Display a map legend in chat when the user requests a legend or asks about the meaning of symbols and visual styles representing map data. Supports whole-map and layer-specific legends, including hidden layers, without requiring completed steps or data source output. Questions about interface controls or toolbar buttons are outside this renderer’s purpose."
+  },
+  "dependency": "jimu-arcgis",
+  "translatedLocales": [
+    "en",
+    "ar",
+    "bg",
+    "bs",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "he",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "no",
+    "nl",
+    "pl",
+    "pt-br",
+    "pt-pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "zh-cn",
+    "uk",
+    "vi",
+    "zh-hk",
+    "zh-tw"
+  ]
+}

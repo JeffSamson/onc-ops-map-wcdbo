@@ -1,0 +1,1028 @@
+{
+  "lastUpdated": "2026-03-18T03:17:26.307Z",
+  "totalWidgets": 72,
+  "widgets": [
+    {
+      "id": "3d-toolbox",
+      "label": "3D Toolbox",
+      "category": "arcgis",
+      "description": "Adds 3D effects like daylight, weather, and shadow cast. Enhances 3D scenes for urban planning.",
+      "defaultSize": {
+        "width": 170,
+        "height": 42
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "coverLayoutBackground": true,
+        "defaultOffPanel": true
+      },
+      "path": "widgets/arcgis/3d-toolbox"
+    },
+    {
+      "id": "analysis",
+      "label": "Analysis",
+      "category": "arcgis",
+      "description": "Adds spatial analysis tools (66 built-in or custom geoprocessing tools). For advanced users who need to perform complex spatial operations.",
+      "defaultSize": {
+        "width": 358,
+        "height": 478
+      },
+      "properties": {
+        "coverLayoutBackground": true,
+        "canConsumeDataAction": true,
+        "notShareDynamicModules": true,
+        "supportAutoSize": false
+      },
+      "path": "widgets/arcgis/analysis"
+    },
+    {
+      "id": "arcgis-map",
+      "label": "Map",
+      "category": "arcgis",
+      "description": "Displays 2D and 3D geographic information. The core component for any map-based app, allowing users to visualize layers and use basic navigation tools.",
+      "defaultSize": {
+        "width": 400,
+        "height": 400
+      },
+      "properties": {
+        "canCreateMapView": true,
+        "hasEmbeddedLayout": true,
+        "passDataSourceToChildren": false,
+        "coverLayoutBackground": true,
+        "watchViewportVisibility": true,
+        "supportAutoSize": false,
+        "canConsumeDataAction": true,
+        "needActiveState": true,
+        "handleA11yLabelInWidget": true
+      },
+      "path": "widgets/arcgis/arcgis-map"
+    },
+    {
+      "id": "basemap-gallery",
+      "label": "Basemap Gallery",
+      "category": "arcgis",
+      "description": "Provides a panel for changing the map's basemap. Allows users to switch between different background contexts, such as imagery, streets, or topographic maps.",
+      "defaultSize": {
+        "width": 320,
+        "height": 400
+      },
+      "properties": {
+        "coverLayoutBackground": true
+      },
+      "path": "widgets/arcgis/basemap-gallery"
+    },
+    {
+      "id": "bookmark",
+      "label": "Bookmark",
+      "category": "arcgis",
+      "description": "Provides a collection of 2D and 3D spatial bookmarks. Allows users to quickly navigate to predefined areas of interest on the map.",
+      "defaultSize": {
+        "width": 516,
+        "height": 210
+      },
+      "properties": {
+        "hasEmbeddedLayout": true,
+        "watchViewportVisibility": true
+      },
+      "path": "widgets/arcgis/bookmark"
+    },
+    {
+      "id": "branch-version-management",
+      "label": "Branch Version Management",
+      "category": "arcgis",
+      "description": "Manages versions of branch-versioned datasets. Used in enterprise workflows to manage database versions.",
+      "defaultSize": {
+        "width": 350,
+        "height": 75,
+        "autoWidth": true,
+        "autoHeight": true
+      },
+      "properties": {},
+      "path": "widgets/arcgis/branch-version-management"
+    },
+    {
+      "id": "building-explorer",
+      "label": "Building Explorer",
+      "category": "arcgis",
+      "description": "Filters and explores components of building scene layers (BIM). Used by architects and facility managers.",
+      "defaultSize": {
+        "width": 300,
+        "height": 465
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "coverLayoutBackground": true
+      },
+      "path": "widgets/arcgis/building-explorer"
+    },
+    {
+      "id": "coordinate-conversion",
+      "label": "Coordinate Conversion",
+      "category": "arcgis",
+      "description": "Converts coordinates between different systems and formats. Used by professionals who need to translate coordinates between formats like DD, DMS, or MGRS.",
+      "defaultSize": {
+        "width": 350,
+        "height": 400
+      },
+      "properties": {
+        "showDescription": true
+      },
+      "path": "widgets/arcgis/coordinate-conversion"
+    },
+    {
+      "id": "coordinates",
+      "label": "Coordinates",
+      "category": "arcgis",
+      "description": "Displays coordinates for maps and scenes. Essential for users who need precise location data in various coordinate systems.",
+      "defaultSize": {
+        "width": 242,
+        "height": 140
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "defaultOffPanel": true
+      },
+      "path": "widgets/arcgis/coordinates"
+    },
+    {
+      "id": "directions",
+      "label": "Directions",
+      "category": "arcgis",
+      "description": "Calculates routes between two or more stops. Ideal for logistics or navigation apps where users need to find the best path between locations.",
+      "defaultSize": {
+        "width": 400,
+        "height": 550
+      },
+      "properties": {
+        "canGenerateMultipleOutputDataSources": true
+      },
+      "path": "widgets/arcgis/directions"
+    },
+    {
+      "id": "display-order",
+      "label": "Image Display Order",
+      "category": "arcgis",
+      "description": "Defines rules for displaying overlapping images in a mosaic. Controls which images are visible when multiple images cover the same area.",
+      "defaultSize": {
+        "width": 358,
+        "height": 478
+      },
+      "properties": {
+        "canConsumeDataAction": true,
+        "notShareDynamicModules": true,
+        "showDescription": true
+      },
+      "path": "widgets/arcgis/display-order"
+    },
+    {
+      "id": "draw",
+      "label": "Draw",
+      "category": "arcgis",
+      "description": "Creates simple graphics (points, lines, polygons) on the map. Useful for users to mark up a map or highlight specific areas during a session.",
+      "defaultSize": {
+        "width": 468,
+        "height": 446,
+        "autoWidth": true,
+        "autoHeight": true
+      },
+      "properties": {
+        "coverLayoutBackground": true
+      },
+      "path": "widgets/arcgis/draw"
+    },
+    {
+      "id": "elevation-profile",
+      "label": "Elevation Profile",
+      "category": "arcgis",
+      "description": "Generates an elevation profile from an input path. Useful for visualizing terrain's vertical change along a route.",
+      "defaultSize": {
+        "width": 600,
+        "height": 400
+      },
+      "properties": {
+        "coverLayoutBackground": true,
+        "needHiddenState": true,
+        "showDescription": true
+      },
+      "path": "widgets/arcgis/elevation-profile"
+    },
+    {
+      "id": "feature-info",
+      "label": "Feature Info",
+      "category": "arcgis",
+      "description": "Shows details about features from a layer. A dedicated panel to display attributes and media of a selected feature.",
+      "defaultSize": {
+        "width": 400,
+        "height": 400
+      },
+      "properties": {
+        "coverLayoutBackground": true,
+        "flipIcon": true,
+        "canConsumeDataAction": true
+      },
+      "path": "widgets/arcgis/feature-info"
+    },
+    {
+      "id": "floor-filter",
+      "label": "Floor Filter",
+      "category": "arcgis",
+      "description": "Explores floor-aware maps and scenes (ArcGIS Indoors). Specifically for indoor mapping, allowing users to switch between different floors of a building.",
+      "defaultSize": {
+        "width": 120,
+        "height": 48,
+        "autoWidth": true,
+        "autoHeight": true
+      },
+      "properties": {},
+      "path": "widgets/arcgis/floor-filter"
+    },
+    {
+      "id": "fly-controller",
+      "label": "Fly Controller",
+      "category": "arcgis",
+      "description": "Navigates through a path or around a point in 3D. Creates cinematic tours of a 3D environment.",
+      "defaultSize": {
+        "width": 262,
+        "height": 44,
+        "autoWidth": true,
+        "autoHeight": true
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "defaultOffPanel": true
+      },
+      "path": "widgets/arcgis/fly-controller"
+    },
+    {
+      "id": "image-collection-explorer",
+      "label": "Image Collection Explorer",
+      "category": "arcgis",
+      "description": "Views individual images in an image collection. Allows users to browse and filter specific images.",
+      "defaultSize": {
+        "width": 400,
+        "height": 800
+      },
+      "properties": {
+        "canConsumeDataAction": true,
+        "notShareDynamicModules": true,
+        "showDescription": true
+      },
+      "path": "widgets/arcgis/image-collection-explorer"
+    },
+    {
+      "id": "legend",
+      "label": "Legend",
+      "category": "arcgis",
+      "description": "Displays labels and symbols for layers in a map. Helps users understand the symbology and meaning of the data displayed on the map.",
+      "defaultSize": {
+        "width": 400,
+        "height": 400
+      },
+      "properties": {
+        "coverLayoutBackground": true,
+        "flipIcon": true
+      },
+      "path": "widgets/arcgis/legend"
+    },
+    {
+      "id": "map-layers",
+      "label": "Map Layers",
+      "category": "arcgis",
+      "description": "Displays a list of map layers and their symbols. Useful for letting users toggle the visibility of specific data layers within the map.",
+      "defaultSize": {
+        "width": 400,
+        "height": 400
+      },
+      "properties": {
+        "canConsumeDataAction": true,
+        "coverLayoutBackground": true
+      },
+      "path": "widgets/arcgis/map-layers"
+    },
+    {
+      "id": "measurement",
+      "label": "Measurement",
+      "category": "arcgis",
+      "description": "Calculates distances, perimeters, and areas. Used for spatial analysis tasks like measuring the length of a trail or the area of a plot of land.",
+      "defaultSize": {
+        "width": 300,
+        "height": 420
+      },
+      "properties": {
+        "coverLayoutBackground": true
+      },
+      "path": "widgets/arcgis/measurement"
+    },
+    {
+      "id": "my-location",
+      "label": "My Location",
+      "category": "arcgis",
+      "description": "Views and records the user's location and movement. Used in mobile-friendly apps to help users see where they are in relation to map features.",
+      "defaultSize": {
+        "width": 360,
+        "height": 430
+      },
+      "properties": {
+        "coverLayoutBackground": true,
+        "canGenerateMultipleOutputDataSources": true,
+        "canConsumeDataAction": true
+      },
+      "path": "widgets/arcgis/my-location"
+    },
+    {
+      "id": "near-me",
+      "label": "Near Me",
+      "category": "arcgis",
+      "description": "Finds and summarizes data about features within a certain distance. Used for 'find my nearest' services.",
+      "defaultSize": {
+        "width": 350,
+        "height": 400
+      },
+      "properties": {
+        "canConsumeDataAction": true,
+        "canGenerateMultipleOutputDataSources": true,
+        "needHiddenState": true,
+        "showDescription": true
+      },
+      "path": "widgets/arcgis/near-me"
+    },
+    {
+      "id": "oriented-imagery-viewer",
+      "label": "Oriented Imagery Viewer",
+      "category": "arcgis",
+      "description": "Visualizes imagery taken from any angle. Useful for inspections or immersive site visits.",
+      "defaultSize": {
+        "width": 380,
+        "height": 460
+      },
+      "properties": {},
+      "path": "widgets/arcgis/oriented-imagery-viewer"
+    },
+    {
+      "id": "processing-templates",
+      "label": "Processing Templates",
+      "category": "arcgis",
+      "description": "Applies raster function templates to imagery layers. Allows users to dynamically change how imagery is processed.",
+      "defaultSize": {
+        "width": 358,
+        "height": 478
+      },
+      "properties": {
+        "canConsumeDataAction": true,
+        "notShareDynamicModules": true,
+        "showDescription": true
+      },
+      "path": "widgets/arcgis/processing-templates"
+    },
+    {
+      "id": "query",
+      "label": "Query",
+      "category": "arcgis",
+      "description": "Retrieves information by running attribute or spatial filters. An advanced search tool that allows users to build specific questions.",
+      "defaultSize": {
+        "width": 350,
+        "height": 400
+      },
+      "properties": {
+        "canConsumeDataAction": true,
+        "coverLayoutBackground": true,
+        "canGenerateMultipleOutputDataSources": true
+      },
+      "path": "widgets/arcgis/query"
+    },
+    {
+      "id": "suitability-modeler",
+      "label": "Suitability Modeler",
+      "category": "arcgis",
+      "description": "Combines and weights layers to evaluate multiple factors. Used for site selection or risk assessment.",
+      "defaultSize": {
+        "width": 400,
+        "height": 500
+      },
+      "properties": {},
+      "path": "widgets/arcgis/suitability-modeler"
+    },
+    {
+      "id": "swipe",
+      "label": "Swipe",
+      "category": "arcgis",
+      "description": "Compares different layers by moving a divider across the map. Excellent for 'before and after' comparisons.",
+      "defaultSize": {
+        "width": 350,
+        "height": 400
+      },
+      "properties": {
+        "coverLayoutBackground": true
+      },
+      "path": "widgets/arcgis/swipe"
+    },
+    {
+      "id": "utility-network-trace",
+      "label": "Utility Network Trace",
+      "category": "arcgis",
+      "description": "A widget to trace the ArcGIS Utility Network",
+      "defaultSize": {
+        "width": 300,
+        "height": 550
+      },
+      "properties": {},
+      "path": "widgets/arcgis/utility-network-trace"
+    },
+    {
+      "id": "ba-infographic",
+      "label": "Business Analyst",
+      "category": "general",
+      "description": "Populates infographics from ArcGIS Business Analyst. Used for market research and site selection.",
+      "defaultSize": {
+        "width": 550,
+        "height": 361
+      },
+      "properties": {
+        "coverLayoutBackground": true,
+        "notShareDynamicModules": true
+      },
+      "path": "widgets/ba-infographic"
+    },
+    {
+      "id": "add-data",
+      "label": "Add Data",
+      "category": "common",
+      "description": "Temporarily adds data sources at runtime. Allows users to bring their own data into the app.",
+      "defaultSize": {
+        "width": 400,
+        "height": 400
+      },
+      "properties": {
+        "canConsumeDataAction": true,
+        "coverLayoutBackground": true
+      },
+      "path": "widgets/common/add-data"
+    },
+    {
+      "id": "button",
+      "label": "Button",
+      "category": "common",
+      "description": "Adds interactive buttons and links. Used for navigation and triggering actions.",
+      "defaultSize": {
+        "width": 220,
+        "height": 50
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "supportRepeat": true,
+        "canCrossLayoutBoundary": true,
+        "coverLayoutBackground": true,
+        "useOwnBorder": true
+      },
+      "path": "widgets/common/button"
+    },
+    {
+      "id": "card",
+      "label": "Card",
+      "category": "common",
+      "description": "Displays related content in a flexible container. Used to create visually appealing summaries.",
+      "defaultSize": {
+        "width": 300,
+        "height": 405
+      },
+      "properties": {
+        "hasEmbeddedLayout": true,
+        "canCrossLayoutBoundary": true,
+        "flipIcon": false,
+        "coverLayoutBackground": true,
+        "supportAutoSize": false,
+        "useDragHandler": true,
+        "useOwnBorder": true
+      },
+      "path": "widgets/common/card"
+    },
+    {
+      "id": "chart",
+      "label": "Chart",
+      "category": "common",
+      "description": "Visualizes quantitative attributes to reveal patterns or trends. Used for data dashboards to show statistics.",
+      "defaultSize": {
+        "width": 540,
+        "height": 360
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "canConsumeDataAction": true,
+        "coverLayoutBackground": true,
+        "notAutoLoadUsedFieldsData": true
+      },
+      "path": "widgets/common/chart"
+    },
+    {
+      "id": "controller",
+      "label": "Widget Controller",
+      "category": "common",
+      "description": "Organizes other widgets. Allows users to open and close widgets from a central toolbar.",
+      "defaultSize": {
+        "height": 54,
+        "width": 200,
+        "autoWidth": true,
+        "autoHeight": true
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "hasEmbeddedLayout": true,
+        "isWidgetController": true,
+        "supportAutoSize": true,
+        "useDragHandler": true,
+        "canCrossLayoutBoundary": true,
+        "needHiddenState": true,
+        "defaultOffPanel": true
+      },
+      "path": "widgets/common/controller"
+    },
+    {
+      "id": "divider",
+      "label": "Divider",
+      "category": "common",
+      "description": "A visual line to separate content. Improves layout clarity and grouping.",
+      "defaultSize": {
+        "width": 300,
+        "height": 50
+      },
+      "properties": {
+        "lockChildren": true,
+        "canCrossLayoutBoundary": true
+      },
+      "path": "widgets/common/divider"
+    },
+    {
+      "id": "edit",
+      "label": "Edit",
+      "category": "common",
+      "description": "Creates, updates, or deletes features. Essential for data collection apps where users need to modify data.",
+      "defaultSize": {
+        "width": 400,
+        "height": 400
+      },
+      "properties": {
+        "coverLayoutBackground": true,
+        "needHiddenState": true
+      },
+      "path": "widgets/common/edit"
+    },
+    {
+      "id": "embed",
+      "label": "Embed",
+      "category": "common",
+      "description": "Embeds external website content or code. Useful for integrating external dashboards or videos.",
+      "defaultSize": {
+        "width": 400,
+        "height": 300
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "coverLayoutBackground": true,
+        "supportAutoSize": false,
+        "handleA11yLabelInWidget": true
+      },
+      "path": "widgets/common/embed"
+    },
+    {
+      "id": "feature-report",
+      "label": "Feature Report",
+      "category": "common",
+      "description": "Generates reports from Survey123 data. Automates the creation of professional documents.",
+      "defaultSize": {
+        "width": 300,
+        "height": 400
+      },
+      "properties": {
+        "coverLayoutBackground": true,
+        "supportAutoSize": false,
+        "notShareDynamicModules": true
+      },
+      "path": "widgets/common/feature-report"
+    },
+    {
+      "id": "filter",
+      "label": "Filter",
+      "category": "common",
+      "description": "Limits visibility of features based on expression criteria. Allows users to narrow down the data shown in the app.",
+      "defaultSize": {
+        "width": 350,
+        "height": 54,
+        "autoHeight": true
+      },
+      "properties": {
+        "notAutoLoadUsedFieldsData": true
+      },
+      "path": "widgets/common/filter"
+    },
+    {
+      "id": "image",
+      "label": "Image",
+      "category": "common",
+      "description": "Adds static or dynamic images. Used for branding, illustration, and visual context.",
+      "defaultSize": {
+        "width": 300,
+        "height": 300
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "supportRepeat": true
+      },
+      "path": "widgets/common/image"
+    },
+    {
+      "id": "language-switcher",
+      "label": "Language switcher",
+      "category": "common",
+      "description": "A widget to switch locale.",
+      "defaultSize": {
+        "width": 300,
+        "height": 50,
+        "autoWidth": true,
+        "autoHeight": true
+      },
+      "properties": {
+        "useOwnBorder": true
+      },
+      "path": "widgets/common/language-switcher"
+    },
+    {
+      "id": "list",
+      "label": "List",
+      "category": "common",
+      "description": "Displays data records in a custom list view. Ideal for showing a collection of items with brief summaries.",
+      "defaultSize": {
+        "width": 620,
+        "height": 275
+      },
+      "properties": {
+        "hasEmbeddedLayout": true,
+        "lockChildren": true,
+        "flipIcon": true,
+        "canConsumeDataAction": true,
+        "canProvideRepeatDataSource": true,
+        "showDescription": true
+      },
+      "path": "widgets/common/list"
+    },
+    {
+      "id": "login",
+      "label": "Login",
+      "category": "common",
+      "description": "This is a sign-in widget.",
+      "defaultSize": {
+        "width": 150,
+        "height": 50,
+        "autoWidth": true,
+        "autoHeight": true
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "defaultOffPanel": true,
+        "canCrossLayoutBoundary": true,
+        "useOwnBorder": true,
+        "coverLayoutBackground": true
+      },
+      "path": "widgets/common/login"
+    },
+    {
+      "id": "menu",
+      "label": "Menu",
+      "category": "common",
+      "description": "Organizes pages and navigation. Provides the main navigation structure for the user interface.",
+      "defaultSize": {
+        "width": 300,
+        "height": 50,
+        "autoHeight": true
+      },
+      "properties": {
+        "hasSettingPage": true
+      },
+      "path": "widgets/common/menu"
+    },
+    {
+      "id": "navigator",
+      "label": "Views Navigation",
+      "category": "common",
+      "description": "Provides navigation controls for views and sections. Helps users move through multi-page or multi-view content.",
+      "defaultSize": {
+        "height": 60,
+        "width": 380,
+        "autoHeight": true,
+        "autoWidth": true
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "coverLayoutBackground": true
+      },
+      "path": "widgets/common/navigator"
+    },
+    {
+      "id": "print",
+      "label": "Print",
+      "category": "common",
+      "description": "Prints web maps with various layout options. Allows users to export their current map view into a physical or digital document format.",
+      "defaultSize": {
+        "width": 360,
+        "height": 460
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "defaultOffPanel": false,
+        "supportAutoSize": false,
+        "needHiddenState": true
+      },
+      "path": "widgets/common/print"
+    },
+    {
+      "id": "search",
+      "label": "Search",
+      "category": "common",
+      "description": "Finds features, records, or locations based on layers and locators. The primary tool for users to find specific addresses or data points.",
+      "defaultSize": {
+        "width": 400,
+        "height": 34,
+        "autoHeight": true
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "canGenerateMultipleOutputDataSources": true,
+        "defaultOffPanel": true,
+        "canCrossLayoutBoundary": true
+      },
+      "path": "widgets/common/search"
+    },
+    {
+      "id": "select",
+      "label": "Select",
+      "category": "common",
+      "description": "Selects features using various interactive methods. Used to highlight specific data points for further action.",
+      "defaultSize": {
+        "width": 400,
+        "height": 400
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "coverLayoutBackground": true,
+        "canConsumeDataAction": true
+      },
+      "path": "widgets/common/select"
+    },
+    {
+      "id": "share",
+      "label": "Share",
+      "category": "common",
+      "description": "This is the widget used in developer guide",
+      "defaultSize": {
+        "width": 24,
+        "height": 24,
+        "autoWidth": true,
+        "autoHeight": true
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "defaultOffPanel": true
+      },
+      "path": "widgets/common/share"
+    },
+    {
+      "id": "table",
+      "label": "Table",
+      "category": "common",
+      "description": "Displays interactive attribute tables for feature layers. Provides a spreadsheet-like view of data for detailed inspection.",
+      "defaultSize": {
+        "width": 600,
+        "height": 400
+      },
+      "properties": {
+        "coverLayoutBackground": true,
+        "canConsumeDataAction": true,
+        "notAutoLoadUsedFieldsData": true,
+        "needActiveState": true
+      },
+      "path": "widgets/common/table"
+    },
+    {
+      "id": "text",
+      "label": "Text",
+      "category": "common",
+      "description": "Adds static or dynamic text. The building blocks for branding, instructions, and labels.",
+      "defaultSize": {
+        "width": 360,
+        "height": 70
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "supportInlineEditing": true,
+        "supportRepeat": true
+      },
+      "path": "widgets/common/text"
+    },
+    {
+      "id": "theme-mode",
+      "label": "Theme mode switcher",
+      "category": "common",
+      "description": "This is the widget used in developer guide",
+      "defaultSize": {
+        "width": 32,
+        "height": 32,
+        "autoWidth": true,
+        "autoHeight": true
+      },
+      "properties": {
+        "hasConfigInSettingPage": false,
+        "hasSettingPage": false,
+        "defaultOffPanel": true
+      },
+      "path": "widgets/common/theme-mode"
+    },
+    {
+      "id": "timeline",
+      "label": "Timeline",
+      "category": "common",
+      "description": "Views temporal data to see changes over time. Ideal for visualizing historical data.",
+      "defaultSize": {
+        "width": 480,
+        "height": 156,
+        "autoHeight": true
+      },
+      "properties": {
+        "coverLayoutBackground": true,
+        "defaultOffPanel": true
+      },
+      "path": "widgets/common/timeline"
+    },
+    {
+      "id": "document-explorer",
+      "label": "Document Explorer",
+      "category": "geobim",
+      "description": "A widget to display project documents and folders from Autodesk Construction Cloud.",
+      "defaultSize": {
+        "width": 450,
+        "height": 350
+      },
+      "properties": {
+        "showDescription": true
+      },
+      "path": "widgets/geobim/document-explorer"
+    },
+    {
+      "id": "document-viewer",
+      "label": "Document Viewer",
+      "category": "geobim",
+      "description": "A widget to display and interact with 2D and 3D documents from Autodesk Construction Cloud.",
+      "defaultSize": {
+        "width": 300,
+        "height": 500
+      },
+      "properties": {
+        "showDescription": true
+      },
+      "path": "widgets/geobim/document-viewer"
+    },
+    {
+      "id": "link-explorer",
+      "label": "Link Explorer",
+      "category": "geobim",
+      "description": "A widget to display linked Autodesk Construction Cloud documents of features in web maps and web scenes.",
+      "defaultSize": {
+        "width": 450,
+        "height": 350
+      },
+      "properties": {
+        "showDescription": true
+      },
+      "path": "widgets/geobim/link-explorer"
+    },
+    {
+      "id": "add-line-event",
+      "label": "Add Line Event",
+      "category": "lrs",
+      "description": "",
+      "defaultSize": {
+        "width": 350,
+        "height": 400
+      },
+      "properties": {},
+      "path": "widgets/lrs/add-line-event"
+    },
+    {
+      "id": "add-point-event",
+      "label": "Add Point Event",
+      "category": "lrs",
+      "description": "",
+      "defaultSize": {
+        "width": 350,
+        "height": 400
+      },
+      "properties": {},
+      "path": "widgets/lrs/add-point-event"
+    },
+    {
+      "id": "dynamic-segmentation",
+      "label": "Dynamic Segmentation",
+      "category": "lrs",
+      "description": "",
+      "defaultSize": {
+        "width": 600,
+        "height": 400
+      },
+      "properties": {
+        "canConsumeDataAction": true,
+        "canGenerateMultipleOutputDataSources": true
+      },
+      "path": "widgets/lrs/dynamic-segmentation"
+    },
+    {
+      "id": "identify",
+      "label": "LRS Identify",
+      "category": "lrs",
+      "description": "",
+      "defaultSize": {
+        "width": 100,
+        "height": 50,
+        "autoWidth": true,
+        "autoHeight": true
+      },
+      "properties": {
+        "canConsumeDataAction": true,
+        "canGenerateMultipleOutputDataSources": true
+      },
+      "path": "widgets/lrs/identify"
+    },
+    {
+      "id": "lrs-controller",
+      "label": "LRS Controller",
+      "category": "lrs",
+      "description": "",
+      "defaultSize": {
+        "width": 800,
+        "height": 400
+      },
+      "properties": {
+        "hasSettingPage": true,
+        "hasEmbeddedLayout": true,
+        "isWidgetController": true,
+        "canCrossLayoutBoundary": true,
+        "canConsumeDataAction": true,
+        "useDragHandler": true,
+        "passDataSourceToChildren": false
+      },
+      "path": "widgets/lrs/lrs-controller"
+    },
+    {
+      "id": "merge-events",
+      "label": "Merge Events",
+      "category": "lrs",
+      "description": "",
+      "defaultSize": {
+        "width": 350,
+        "height": 400
+      },
+      "properties": {},
+      "path": "widgets/lrs/merge-events"
+    },
+    {
+      "id": "search-by-route",
+      "label": "Search By Route",
+      "category": "lrs",
+      "description": "",
+      "defaultSize": {
+        "width": 350,
+        "height": 400
+      },
+      "properties": {
+        "canConsumeDataAction": true,
+        "coverLayoutBackground": true,
+        "canGenerateMultipleOutputDataSources": true
+      },
+      "path": "widgets/lrs/search-by-route"
+    },
+    {
+      "id": "split-event",
+      "label": "Split Event",
+      "category": "lrs",
+      "description": "",
+      "defaultSize": {
+        "width": 350,
+        "height": 400
+      },
+      "properties": {},
+      "path": "widgets/lrs/split-event"
+    },
+    {
+      "id": "survey123",
+      "label": "Survey",
+      "category": "general",
+      "description": "Integrates ArcGIS Survey123 forms. Used to embed data collection forms directly into the web experience.",
+      "defaultSize": {
+        "width": 300,
+        "height": 400
+      },
+      "properties": {
+        "coverLayoutBackground": true,
+        "supportAutoSize": false
+      },
+      "path": "widgets/survey123"
+    }
+  ]
+}

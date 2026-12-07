@@ -1,0 +1,153 @@
+{
+  "name": "draw",
+  "label": "Draw",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "This is the widget used in developer guide",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "publishMessages": [],
+  "messageActions": [],
+  "defaultSize": {
+    "width": 468,
+    "height": 446,
+    "autoWidth": true,
+    "autoHeight": true
+  },
+  "properties": {
+    "coverLayoutBackground": true,
+    "needHiddenState": true
+  },
+  "aiActions": {
+    "uri": "runtime/ai-actions/index",
+    "description": "Control Draw widget runtime behavior. The draw actions do not accept coordinate inputs directly, they accept data sources.",
+    "actions": [
+      {
+        "name": "drawPoint",
+        "label": "Add drawings",
+        "description": "Use Draw to draw point graphics. Do not use this action for circles, buffers, radius-based areas, or requests that should draw an area around a center point.",
+        "useContext": [
+          "DATA_SOURCE"
+        ],
+        "supportDataSourceTypes": [
+          "FEATURE_LAYER"
+        ]
+      },
+      {
+        "name": "drawLine",
+        "label": "Add drawings",
+        "description": "Use Draw to draw one regular or freehand line graphic per call.",
+        "useContext": [
+          "DATA_SOURCE"
+        ],
+        "supportDataSourceTypes": [
+          "FEATURE_LAYER"
+        ]
+      },
+      {
+        "name": "drawPolygon",
+        "label": "Add drawings",
+        "description": "Use Draw to draw polygon, freehand polygon, or rectangle graphics. For circle, buffer, or radius-based area requests, use drawCircle instead.",
+        "useContext": [
+          "DATA_SOURCE"
+        ],
+        "supportDataSourceTypes": [
+          "FEATURE_LAYER"
+        ]
+      },
+      {
+        "name": "drawCircle",
+        "label": "Add drawings",
+        "description": "Use Draw to draw circle graphics. Use this action for circles, buffers, and radius-based area requests around point features.",
+        "useContext": [
+          "DATA_SOURCE"
+        ],
+        "supportDataSourceTypes": [
+          "FEATURE_LAYER"
+        ]
+      },
+      {
+        "name": "drawText",
+        "label": "Add drawings",
+        "description": "Use Draw to draw text graphics at point feature locations. Do not use this action for points, lines, polygons, circles, buffers, or radius-based areas.",
+        "useContext": [
+          "DATA_SOURCE"
+        ],
+        "supportDataSourceTypes": [
+          "FEATURE_LAYER"
+        ]
+      },
+      {
+        "name": "exportDrawGraphics",
+        "label": "Export drawings",
+        "description": "Export, download, save, or get all graphics currently created in the Draw widget as JSON. Do not call this action for selected or specific graphics, or any subset."
+      },
+      {
+        "name": "clearDrawGraphics",
+        "label": "Clear drawings",
+        "description": "Clear graphics currently created in the Draw widget. Clear all graphics, or clear only point, line, polygon, or text graphics."
+      }
+    ]
+  },
+  "configAIActions": {
+    "uri": "setting/ai-actions/config-ai-actions",
+    "actions": [
+      {
+        "name": "selectMapWidget",
+        "description": "Select the map widget used by the Draw widget",
+        "type": "SELECT_MAP"
+      },
+      {
+        "name": "configDrawWidget",
+        "description": "Configure the Draw widget",
+        "type": "CONFIG_WIDGET"
+      }
+    ],
+    "description": "Configure the Draw widget and select its map dependency."
+  },
+  "translatedLocales": [
+    "en",
+    "ar",
+    "bg",
+    "bs",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "he",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "no",
+    "nl",
+    "pl",
+    "pt-br",
+    "pt-pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "zh-cn",
+    "uk",
+    "vi",
+    "zh-hk",
+    "zh-tw"
+  ],
+  "dependency": "jimu-arcgis"
+}

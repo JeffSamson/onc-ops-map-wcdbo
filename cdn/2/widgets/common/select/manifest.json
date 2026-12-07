@@ -1,0 +1,112 @@
+{
+  "name": "select",
+  "label": "Select",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "This is the widget used in developer guide",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "publishMessages": [
+    "DATA_RECORDS_SELECTION_CHANGE"
+  ],
+  "messageActions": [],
+  "defaultSize": {
+    "width": 400,
+    "height": 400
+  },
+  "properties": {
+    "hasSettingPage": true,
+    "coverLayoutBackground": true,
+    "canConsumeDataAction": true,
+    "needHiddenState": true
+  },
+  "excludeDataActions": [
+    "setFilter",
+    "arcgis-map.addToMap",
+    "table.addToTable"
+  ],
+  "dataActions": [],
+  "extensions": [
+    {
+      "name": "appConfigOperations",
+      "point": "APP_CONFIG_OPERATIONS",
+      "uri": "tools/app-config-operations"
+    },
+    {
+      "name": "builderOperations",
+      "point": "BUILDER_OPERATIONS",
+      "uri": "tools/builder-operations"
+    }
+  ],
+  "configAIActions": {
+    "uri": "setting/ai-actions/config-ai-actions",
+    "actions": [
+      {
+        "name": "selectDataSource",
+        "type": "SELECT_DATA_SOURCE",
+        "useContext": [
+          "DATA_SOURCE"
+        ],
+        "description": "Select target data sources and/or spatial data sources for the select widget. Use target data sources when the widget selects records directly from data sources, and use spatial data sources when the widget needs spatial filtering in either map mode or data source mode."
+      },
+      {
+        "name": "selectMapWidget",
+        "type": "SELECT_MAP",
+        "description": "Select the map widget used by the select widget and switch the widget to map mode. This is the default dependency action for the select widget."
+      },
+      {
+        "name": "configSelectWidget",
+        "type": "CONFIG_WIDGET",
+        "useContext": [
+          "DATA_SOURCE"
+        ],
+        "description": "Config the select widget. One of the dependency actions should also be used to select either data sources or a map widget."
+      }
+    ],
+    "description": "Configure the Select widget. By default, select a map widget dependency and keep map mode. Use selectDataSource for spatial data sources in map mode, or for target data sources with optional spatial data sources in data source mode."
+  },
+  "translatedLocales": [
+    "en",
+    "ar",
+    "bg",
+    "bs",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "he",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "no",
+    "nl",
+    "pl",
+    "pt-br",
+    "pt-pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "zh-cn",
+    "uk",
+    "vi",
+    "zh-hk",
+    "zh-tw"
+  ]
+}

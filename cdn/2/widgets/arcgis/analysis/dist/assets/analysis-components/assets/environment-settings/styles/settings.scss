@@ -1,0 +1,43 @@
+:root {
+  display: flex;
+}
+
+.control-spacing {
+  margin-bottom: var(--analysis-three-quarter-spacing);
+}
+
+.label-container {
+  display: flex;
+  margin-bottom: var(--analysis-quarter-spacing);
+  gap: var(--analysis-quarter-spacing);
+}
+
+.environment-setting-state {
+  --calcite-label-text-color: var(--calcite-color-text-2);
+}
+
+.information-icon {
+  margin: 0rem 0.5rem 0.5rem 0.5rem;
+  --calcite-icon-color: var(--calcite-color-status-info);
+}
+
+.environment-setting-status {
+  display: flex;
+  align-items: center;
+  gap: var(--analysis-quarter-spacing);
+}
+
+.analysis-border {
+  border: 1px solid var(--analysis-ui-border-input);
+}
+
+.notice-margin-global {
+  margin: var(--analysis-full-spacing) var(--analysis-three-quarter-spacing);
+}
+
+.analysis-panel-back-button {
+  border-width: 0;
+  border-color: var(--calcite-color-border-3);
+  border-style: solid;
+  border-inline-end-width: 1px;
+}

@@ -1,0 +1,22 @@
+export default {
+  _widgetLabel: 'Map Layers',
+  _ai_action_showLayers_label: 'Show layers',
+  _ai_action_hideLayers_label: 'Hide layers',
+  _ai_action_showLabels_label: 'Show labels',
+  _ai_action_hideLabels_label: 'Hide labels',
+  _ai_action_enableLayerPopups_label: 'Enable layer popups',
+  _ai_action_disableLayerPopups_label: 'Disable layer popups',
+  _ai_action_setLayerTransparency_label: 'Set layer transparency',
+  _ai_action_setLayerVisibilityRange_label: 'Set layer visibility range',
+  goto: 'Zoom to',
+  information: 'Details',
+  showLabels: 'Show labels',
+  hideLabels: 'Hide labels',
+  emptyListTip: 'There are currently no items to display',
+  enablePopup: 'Enable pop-up',
+  disablePopup: 'Disable pop-up',
+  visibilityRange: 'Visibility range',
+  changeSymbol: 'Change symbol',
+  usePredefinedSymbols: 'Use predefined symbols',
+  useCustomSymbols: 'Use custom symbols'
+}

@@ -1,0 +1,1 @@
+var h='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><path d="M6 26.9H4v-.8h2zm0-14.8H4v.8h2zm7.9 8.8h10.2V49h.8V20.1H13.1V49h.8zm15 10h10.2V49h.8V30.1H28.1V49h.8zm15-21h10.2V49h.8V9.1H43.1V49h.8zM48.1 57h.8v-2h-.8zM9 52.1h-.1V8h-.8v44.1H4v.8h4.1V57h.8v-4.1H59v-.8zM35.1 57h.8v-2h-.8zM6 39.1H4v.8h2zM21.1 57h.8v-2h-.8z"/></svg>';export{h as default};

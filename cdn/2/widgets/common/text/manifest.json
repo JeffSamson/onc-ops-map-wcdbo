@@ -1,0 +1,106 @@
+{
+  "name": "text",
+  "label": "Text",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "This is the widget used in developer guide",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "defaultSize": {
+    "width": 360,
+    "height": 70
+  },
+  "properties": {
+    "hasSettingPage": true,
+    "supportInlineEditing": true,
+    "supportRepeat": true,
+    "hasBuilderSupportModule": true
+  },
+  "extensions": [
+    {
+      "name": "inline-editing",
+      "point": "CONTEXT_TOOL",
+      "uri": "tools/inline-editing"
+    },
+    {
+      "name": "expression",
+      "point": "CONTEXT_TOOL",
+      "uri": "tools/expression"
+    },
+    {
+      "name": "arcade",
+      "point": "CONTEXT_TOOL",
+      "uri": "tools/arcade"
+    },
+    {
+      "name": "appConfigOperations",
+      "point": "APP_CONFIG_OPERATIONS",
+      "uri": "tools/app-config-operations"
+    },
+    {
+      "name": "builderOperations",
+      "point": "BUILDER_OPERATIONS",
+      "uri": "tools/builder-operations"
+    }
+  ],
+  "configAIActions": {
+    "uri": "setting/ai-actions/config-ai-actions",
+    "description": "Configure the Text widget. Use only values supported by the Text setting panel or rich text editor. Use config.text or config.content with replaceText true only when replacing all visible text. Use config.operation APPEND, PREPEND, INSERT_BEFORE, or INSERT_AFTER to add text while preserving rich text. INSERT_BEFORE and INSERT_AFTER require config.referenceText. Do not use config.text or config.content to create dynamic field expressions such as {}, {field}, or label: {fieldName}. For format-only updates, provide config.format so existing text is preserved. This action supports whole-text formatting only and should not be used for partial line, selected-text, exact-text, or range formatting. Select data source dependency only when dynamic content is requested.",
+    "actions": [
+      {
+        "name": "selectDataSource",
+        "description": "Select the data sources used by the text widget. This only connects data sources; it does not modify text content or create field expressions.",
+        "type": "SELECT_DATA_SOURCE"
+      },
+      {
+        "name": "configTextWidget",
+        "description": "Configure text widget content, placeholder, tooltip, wrap, color, and existing dynamic style enablement. Does not support creating dynamic field expressions such as {}, {field}, or label: {fieldName}.",
+        "type": "CONFIG_WIDGET"
+      }
+    ]
+  },
+  "translatedLocales": [
+    "en",
+    "ar",
+    "bg",
+    "bs",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "he",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "no",
+    "nl",
+    "pl",
+    "pt-br",
+    "pt-pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "zh-cn",
+    "uk",
+    "vi",
+    "zh-hk",
+    "zh-tw"
+  ]
+}

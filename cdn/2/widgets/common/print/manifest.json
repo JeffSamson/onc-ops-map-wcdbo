@@ -1,0 +1,112 @@
+{
+  "name": "print",
+  "label": "Print",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "This is the widget used in developer guide",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "defaultSize": {
+    "width": 360,
+    "height": 460
+  },
+  "properties": {
+    "hasSettingPage": true,
+    "supportAutoSize": false,
+    "needHiddenState": true
+  },
+  "extensions": [
+    {
+      "name": "appConfigOperations",
+      "point": "APP_CONFIG_OPERATIONS",
+      "uri": "tools/app-config-operations"
+    },
+    {
+      "name": "builderOperations",
+      "point": "BUILDER_OPERATIONS",
+      "uri": "tools/builder-operations"
+    }
+  ],
+  "configAIActions": {
+    "uri": "setting/ai-actions/config-ai-actions",
+    "description": "Configure the Print widget and select its 2D map dependency. Use configPrintWidget to configure an existing app printing utility, widget mode, preview style, print template common settings, and existing templates. Use newTemplate to add a custom print template (optionally with Service Layout), and use templateCommonSetting for shared template settings such as title and DPI. For all templates, combine the relevant templateCommonSetting or templateSettings patch with applyToAllTemplates: true. Use templateSettings.allEditableSettingsEnabled to enable or disable all supported layout-option editable settings without changing common settings or override switches. Use template.templateCommonSettingOverride or template.settings only for a specific identified template. These settings are distinct from general widget common configuration (label, data actions, accessibility). Do not add a Portal utility or create a new utility. Use request listUtilities, listFormats, or listLayouts to retrieve supported options. A newly added Print widget automatically uses the organization default printing utility.",
+    "actions": [
+      {
+        "name": "configPrintWidget",
+        "description": "Configure Print widget mode, preview appearance, Print template common settings such as title and DPI, template-specific layout defaults and editable settings, and existing app printing utilities. For all print templates, set applyToAllTemplates: true with templateCommonSetting or templateSettings. To enable or disable all layout-option editable settings, set templateSettings.allEditableSettingsEnabled to true or false; unsupported settings are skipped and common settings and override switches remain unchanged. Use template.templateCommonSettingOverride or template.settings for one identified template. Print settings are distinct from general widget common configuration, which controls widget label, data actions, and accessibility. It can list app Print utilities, supported output formats, or Service Layouts. Do not add Portal utilities through this action. A new Print widget automatically uses the organization's default printing utility when no utility is specified.",
+        "type": "CONFIG_WIDGET"
+      },
+      {
+        "name": "selectMapWidget",
+        "description": "Select the 2D map widget used by the Print widget.",
+        "type": "SELECT_MAP"
+      }
+    ]
+  },
+  "aiActions": {
+    "uri": "runtime/ai-actions/print-ai-action",
+    "description": "Print maps and control the print preview area. Use these actions only for requested printing or preview changes. Read-only questions about configured templates, formats, and settings belong to App Guide.",
+    "actions": [
+      {
+        "name": "showPrintArea",
+        "label": "Show print area",
+        "undoName": "undoShowPrintArea",
+        "description": "Show the print preview area on the map."
+      },
+      {
+        "name": "hidePrintArea",
+        "label": "Hide print area",
+        "description": "Hide the print preview area on the map."
+      },
+      {
+        "name": "print",
+        "label": "Print",
+        "description": "Print map and return the print file URL. Do not force users to provide parameters. If no print template is specified, use the first available print template by default. Unless explicitly requested by the user, do not show the print area. If print area is shown during the process, hide it after printing completes."
+      }
+    ]
+  },
+  "translatedLocales": [
+    "en",
+    "ar",
+    "bg",
+    "bs",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "he",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "no",
+    "nl",
+    "pl",
+    "pt-br",
+    "pt-pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "zh-cn",
+    "uk",
+    "vi",
+    "zh-hk",
+    "zh-tw"
+  ]
+}

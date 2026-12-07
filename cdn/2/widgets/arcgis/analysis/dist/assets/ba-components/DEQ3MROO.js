@@ -1,0 +1,1 @@
+import{F as t}from"./VHJ3GF6C.js";var e=t({defaultAssetPath:"https://js.arcgis.com/5.2.0/ba-components/",hydratedAttribute:"hydrated"}),{customElement:i,getAssetPath:m,setAssetPath:u}=e;e.t=void 0,e.o=void 0,e.c=void 0,e.r=void 0;export{e as a,i as b,m as c};

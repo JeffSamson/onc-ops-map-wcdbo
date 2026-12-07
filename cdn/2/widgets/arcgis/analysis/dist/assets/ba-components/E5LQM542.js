@@ -1,0 +1,1 @@
+var h='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><path d="M26.1 44.9h19.8V18.1H26.1zm.8-26h18.2v25.2H26.9zM3.1 4.1v10.8h42.8V4.1zm42 10H3.9V4.9h41.2zm-42 30.8h19.8V18.1H3.1zm.8-26h18.2v25.2H3.9z"/></svg>';export{h as default};

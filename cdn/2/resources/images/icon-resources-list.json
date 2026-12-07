@@ -1,0 +1,32 @@
+{
+  "1787078306321.png": {
+    "svg": "${appResourceUrl}/images/icon_picker_in_setting/1787078306321.png",
+    "properties": {
+      "filename": "1787078306321.png",
+      "originalName": "layers_256.png",
+      "path": "${appResourceUrl}/images/icon_picker_in_setting/1787078306321.png",
+      "isUploaded": true,
+      "inlineSvg": false
+    }
+  },
+  "1796417544728.png": {
+    "svg": "${appResourceUrl}/images/icon_picker_in_setting/1796417544728.png",
+    "properties": {
+      "filename": "1796417544728.png",
+      "originalName": "file-type-csv.png",
+      "path": "${appResourceUrl}/images/icon_picker_in_setting/1796417544728.png",
+      "isUploaded": true,
+      "inlineSvg": false
+    }
+  },
+  "1796417747197.png": {
+    "svg": "${appResourceUrl}/images/icon_picker_in_setting/1796417747197.png",
+    "properties": {
+      "filename": "1796417747197.png",
+      "originalName": "file-type-csv-white.png",
+      "path": "${appResourceUrl}/images/icon_picker_in_setting/1796417747197.png",
+      "isUploaded": true,
+      "inlineSvg": false
+    }
+  }
+}

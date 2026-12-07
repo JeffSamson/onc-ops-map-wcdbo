@@ -1,0 +1,108 @@
+{
+  "name": "map-layers",
+  "label": "Map Layers",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "This is the widget used in developer guide",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "publishMessages": [],
+  "messageActions": [],
+  "defaultSize": {
+    "width": 400,
+    "height": 400
+  },
+  "properties": {
+    "canConsumeDataAction": true,
+    "coverLayoutBackground": true
+  },
+  "extensions": [
+    {
+      "name": "appConfigOperations",
+      "point": "APP_CONFIG_OPERATIONS",
+      "uri": "tools/app-config-operations"
+    }
+  ],
+  "aiActions": {
+    "uri": "runtime/ai-actions/map-layers-ai-actions",
+    "description": "Control the existing Map Layers widget at runtime. Available AI actions depend on enabled Map Layers options. When both a Map Layers widget and a Map widget can control map layer visibility, labels, or popups, and both are visible, prefer this Map Layers widget."
+  },
+  "humanInput": {
+    "uri": "runtime/human-input",
+    "description": "Render Map Layers transparency and visibility range controls in the chat window."
+  },
+  "configAIActions": {
+    "uri": "setting/ai-actions/config-ai-actions",
+    "actions": [
+      {
+        "name": "selectDataSource",
+        "description": "Select the web map or web scene data source used by the map-layers widget and switch the widget to data-source mode",
+        "type": "SELECT_DATA_SOURCE"
+      },
+      {
+        "name": "selectMapWidget",
+        "description": "Select the map widget used by the map-layers widget and switch the widget to map-widget mode",
+        "type": "SELECT_MAP"
+      },
+      {
+        "name": "configMapLayersWidget",
+        "description": "Config the map-layers widget. One of the dependency actions should also be used to select either a data source or a map widget.",
+        "type": "CONFIG_WIDGET"
+      }
+    ],
+    "description": "Configure the Map Layers widget. Select either a data source or a map widget as a dependency."
+  },
+  "dependency": "jimu-arcgis",
+  "excludeDataActions": [
+    "arcgis-map.*",
+    "exportSelected",
+    "elevation-profile.*",
+    "table.viewInTable",
+    "relatedData",
+    "directions.*"
+  ],
+  "translatedLocales": [
+    "en",
+    "ar",
+    "bg",
+    "bs",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "he",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "no",
+    "nl",
+    "pl",
+    "pt-br",
+    "pt-pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "zh-cn",
+    "uk",
+    "vi",
+    "zh-hk",
+    "zh-tw"
+  ]
+}

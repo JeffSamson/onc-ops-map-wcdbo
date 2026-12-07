@@ -1,0 +1,139 @@
+{
+  "name": "share",
+  "label": "Share",
+  "type": "widget",
+  "version": "1.22.0",
+  "exbVersion": "1.22.0",
+  "author": "Esri R&D Center Beijing",
+  "description": "This is the widget used in developer guide",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {
+    "hasSettingPage": true,
+    "defaultInControllerUx": "offPanel"
+  },
+  "extensions": [
+    {
+      "name": "builderOperations",
+      "point": "BUILDER_OPERATIONS",
+      "uri": "tools/builder-operations"
+    }
+  ],
+  "configAIActions": {
+    "uri": "setting/ai-actions/config-ai-actions",
+    "actions": [
+      {
+        "name": "configShareWidget",
+        "description": "Configure share widget display mode, short link behavior, share options, inline design, tooltip, and custom email content.",
+        "type": "CONFIG_WIDGET"
+      }
+    ],
+    "description": "Configure the Share widget. Configure only existing Share setting options: popup or inline mode, short link, share options, inline design, tooltip, and custom email content. Popup icon selection is not supported."
+  },
+  "aiRenderer": {
+    "uri": "runtime/ai-renderer",
+    "description": "Display one downloadable QR code in the final response using output.payload.params from the completed generateQRCode action with output type widget. This structured output contains QR sharing data that has not been displayed yet; use this renderer to display it. App links and iframe embed code are returned as text messages; do not select this renderer for embed sharing or embed-code resizing."
+  },
+  "aiActions": {
+    "uri": "runtime/ai-actions/share-ai-actions",
+    "description": "Create app links, short links, QR codes, iframe embed code, email shares, and direct social shares. Actions honor the Share widget's current mode, enabled share options, and short-link setting.",
+    "actions": [
+      {
+        "name": "getAppLink",
+        "isReadOnly": true,
+        "supportRunInHidden": true,
+        "description": "Get, copy, or share the app link. For an original, full, or unshortened URL, set useShortLink false. Set true for an explicit short-link request, allowed only when the widget enables short links. Omit to follow the saved Share configuration. Includes the current page and URL state; falls back to the full link if shortening fails."
+      },
+      {
+        "name": "getAppLinkWithUrlParameters",
+        "isReadOnly": true,
+        "supportRunInHidden": true,
+        "description": "Only use when the user explicitly requests URL parameters or the current page or URL state. Returns the current app link including the current page, query string, and hash URL state."
+      },
+      {
+        "name": "createShortLink",
+        "isReadOnly": true,
+        "supportRunInHidden": true,
+        "description": "Create a short app link, optionally including the current page and app URL state."
+      },
+      {
+        "name": "generateQRCode",
+        "isReadOnly": true,
+        "supportRunInHidden": true,
+        "description": "Prepare the current app URL for QR sharing without displaying a QR code. Returns structured widget output containing QR parameters in output.payload.params. The Share renderer displays one downloadable QR code in the final response using those parameters."
+      },
+      {
+        "name": "getAppEmbedCode",
+        "isReadOnly": true,
+        "supportRunInHidden": true,
+        "description": "Get copyable 800 by 600 iframe embed code for the current app."
+      },
+      {
+        "name": "adjustEmbedCodeSize",
+        "isReadOnly": true,
+        "supportRunInHidden": true,
+        "description": "Resize existing iframe embed code using a Share size preset or custom width and height, and return the result with a copy button."
+      },
+      {
+        "name": "shareViaEmail",
+        "isReadOnly": true,
+        "supportRunInHidden": true,
+        "description": "Attempt to open the user's email client with the app title, link, and configured Share email content. In Builder, return the preview-only notice without attempting to open the email client. The browser cannot confirm whether the email client opened. Use useShortLink to request a short link or full URL; omit to follow the saved Share configuration. Short-link requests are rejected when the widget disables short links."
+      },
+      {
+        "name": "shareViaSocialMedia",
+        "isReadOnly": true,
+        "supportRunInHidden": true,
+        "description": "Open app sharing directly for all requested facebook, x, pinterest, or linkedin platforms in one action call."
+      }
+    ]
+  },
+  "defaultSize": {
+    "width": 24,
+    "height": 24,
+    "autoWidth": true,
+    "autoHeight": true
+  },
+  "translatedLocales": [
+    "en",
+    "ar",
+    "bg",
+    "bs",
+    "ca",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "he",
+    "hr",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "lt",
+    "lv",
+    "no",
+    "nl",
+    "pl",
+    "pt-br",
+    "pt-pt",
+    "ro",
+    "ru",
+    "sk",
+    "sl",
+    "sr",
+    "sv",
+    "th",
+    "tr",
+    "zh-cn",
+    "uk",
+    "vi",
+    "zh-hk",
+    "zh-tw"
+  ]
+}
