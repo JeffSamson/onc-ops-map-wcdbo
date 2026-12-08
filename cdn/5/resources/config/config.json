@@ -250,6 +250,28 @@
             "vCenter": false,
             "hCenter": false
           }
+        },
+        "4": {
+          "type": "WIDGET",
+          "widgetId": "widget_136",
+          "bbox": {
+            "left": "82.6%",
+            "right": "9.7%",
+            "top": "20.2%",
+            "bottom": "30.4%",
+            "width": "7.7%",
+            "height": "49.4%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
         }
       },
       "type": "FIXED",
@@ -259,6 +281,7 @@
       "order": [
         "0",
         "2",
+        "4",
         "3"
       ]
     },
@@ -519,35 +542,11 @@
             "hCenter": false
           },
           "isPending": true
-        },
-        "2": {
-          "type": "WIDGET",
-          "widgetId": "widget_27",
-          "bbox": {
-            "left": "0%",
-            "right": "0%",
-            "top": "94.2%",
-            "bottom": "0.00%",
-            "width": "100%",
-            "height": "50.00px"
-          },
-          "setting": {
-            "autoProps": {
-              "width": "STRETCH",
-              "height": "CUSTOM",
-              "left": false,
-              "right": false,
-              "top": true,
-              "bottom": false
-            },
-            "hCenter": false
-          }
         }
       },
       "order": [
         "0",
-        "1",
-        "2"
+        "1"
       ]
     },
     "layout_33": {
@@ -681,69 +680,10 @@
       "label": "Second"
     },
     "layout_38": {
-      "content": {
-        "0": {
-          "type": "WIDGET",
-          "widgetId": "widget_7",
-          "bbox": {
-            "left": "0.0%",
-            "right": "0.0%",
-            "top": "0.0%",
-            "bottom": "0.0%",
-            "width": "100.0%",
-            "height": "100.0%"
-          },
-          "setting": {
-            "autoProps": {
-              "right": false,
-              "left": true,
-              "top": true,
-              "bottom": false
-            }
-          }
-        }
-      },
-      "type": "FIXED",
-      "order": [
-        "0"
-      ],
-      "label": "First"
-    },
-    "layout_39": {
-      "content": {
-        "1": {
-          "type": "WIDGET",
-          "widgetId": "widget_17",
-          "bbox": {
-            "left": "60.00px",
-            "right": "81.3%",
-            "top": "60.00px",
-            "bottom": "86.4%",
-            "width": "400.00px",
-            "height": "6.5%"
-          },
-          "setting": {
-            "autoProps": {
-              "width": "AUTO",
-              "height": "AUTO",
-              "left": false,
-              "right": true,
-              "top": false,
-              "bottom": true
-            }
-          }
-        }
-      },
-      "type": "FIXED",
-      "order": [
-        "1"
-      ],
-      "label": "Map FixedLayout"
-    },
-    "layout_40": {
       "content": {},
       "type": "FIXED",
-      "label": "Controller layout"
+      "order": [],
+      "label": "First"
     },
     "layout_41": {
       "content": {},
@@ -803,35 +743,11 @@
             "hCenter": false
           },
           "isPending": true
-        },
-        "2": {
-          "type": "WIDGET",
-          "widgetId": "widget_30",
-          "bbox": {
-            "left": "0%",
-            "right": "0%",
-            "top": "91.0%",
-            "bottom": "0.0%",
-            "width": "100%",
-            "height": "50.00px"
-          },
-          "setting": {
-            "autoProps": {
-              "width": "STRETCH",
-              "height": "CUSTOM",
-              "right": false,
-              "left": false,
-              "top": true,
-              "bottom": false
-            },
-            "hCenter": false
-          }
         }
       },
       "order": [
         "0",
-        "1",
-        "2"
+        "1"
       ]
     },
     "layout_43": {
@@ -965,69 +881,10 @@
       "label": "Second"
     },
     "layout_48": {
-      "content": {
-        "0": {
-          "type": "WIDGET",
-          "widgetId": "widget_7",
-          "bbox": {
-            "left": "0.0%",
-            "right": "0.0%",
-            "top": "0.0%",
-            "bottom": "0.0%",
-            "width": "100.0%",
-            "height": "100.0%"
-          },
-          "setting": {
-            "autoProps": {
-              "right": false,
-              "left": true,
-              "top": true,
-              "bottom": false
-            }
-          }
-        }
-      },
-      "type": "FIXED",
-      "order": [
-        "0"
-      ],
-      "label": "First"
-    },
-    "layout_49": {
-      "content": {
-        "1": {
-          "type": "WIDGET",
-          "widgetId": "widget_17",
-          "bbox": {
-            "left": "10.00px",
-            "right": "81.3%",
-            "top": "50.00px",
-            "bottom": "86.4%",
-            "width": "400.00px",
-            "height": "6.5%"
-          },
-          "setting": {
-            "autoProps": {
-              "width": "AUTO",
-              "height": "AUTO",
-              "left": false,
-              "right": true,
-              "top": false,
-              "bottom": true
-            }
-          }
-        }
-      },
-      "type": "FIXED",
-      "order": [
-        "1"
-      ],
-      "label": "Map FixedLayout"
-    },
-    "layout_50": {
       "content": {},
       "type": "FIXED",
-      "label": "Controller layout"
+      "order": [],
+      "label": "First"
     },
     "layout_51": {
       "content": {},
@@ -1117,29 +974,6 @@
               }
             }
           }
-        },
-        "6": {
-          "type": "WIDGET",
-          "widgetId": "widget_135",
-          "bbox": {
-            "left": "23.0%",
-            "right": "25.0%",
-            "top": "17.0%",
-            "bottom": "42.8%",
-            "width": "52.0%",
-            "height": "40.2%"
-          },
-          "setting": {
-            "autoProps": {
-              "right": true,
-              "left": false,
-              "top": false,
-              "bottom": true
-            },
-            "vCenter": false,
-            "hCenter": false
-          },
-          "isPending": true
         }
       },
       "type": "FIXED",
@@ -1147,7 +981,6 @@
       "order": [
         "4",
         "5",
-        "6",
         "0"
       ]
     },
@@ -1937,128 +1770,6 @@
         }
       }
     },
-    "widget_7": {
-      "uri": "widgets/arcgis/arcgis-map/",
-      "version": "1.22.0",
-      "config": {
-        "toolConfig": {
-          "canZoom": true,
-          "canHome": true,
-          "canSearch": false,
-          "canNavigation": true,
-          "canScaleBar": true
-        },
-        "isUseCustomMapState": true,
-        "initialMapDataSourceID": "dataSource_2",
-        "initialMapState": {
-          "viewPoint": {
-            "rotation": 0,
-            "scale": 147914381.8978885,
-            "targetGeometry": {
-              "spatialReference": {
-                "latestWkid": 3857,
-                "wkid": 102100
-              },
-              "x": -11689853.4875108,
-              "y": 2020763.9626428075
-            }
-          },
-          "extent": {
-            "spatialReference": {
-              "latestWkid": 3857,
-              "wkid": 102100
-            },
-            "xmin": -29966252.698604785,
-            "ymin": -10972307.853381181,
-            "xmax": 6586545.723583184,
-            "ymax": 15013835.778666796
-          },
-          "rotation": 0,
-          "viewType": "2d"
-        },
-        "scaleRange": null,
-        "selectionHighlightColor": "#129dc0",
-        "selectionHighlightHaloColor": "#129dc0",
-        "showPopupUponSelection": true,
-        "popupDockPosition": "auto",
-        "clientQueryDataSourceIds": []
-      },
-      "id": "widget_7",
-      "layouts": {
-        "MapFixedLayout": {
-          "MEDIUM": "layout_39",
-          "SMALL": "layout_49"
-        }
-      },
-      "dataActions": {
-        "showOnMap": {
-          "config": {
-            "isUseCustomSymbol": true,
-            "symbolOption": {
-              "pointSymbol": {
-                "type": "esriSMS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "angle": 0,
-                "xoffset": 0,
-                "yoffset": 0,
-                "size": 12,
-                "style": "esriSMSCircle",
-                "outline": {
-                  "type": "esriSLS",
-                  "color": [
-                    255,
-                    255,
-                    0,
-                    150
-                  ],
-                  "width": 1,
-                  "style": "esriSLSSolid"
-                }
-              },
-              "polylineSymbol": {
-                "type": "esriSLS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "width": 0.75,
-                "style": "esriSLSSolid"
-              },
-              "polygonSymbol": {
-                "type": "esriSFS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "outline": {
-                  "type": "esriSLS",
-                  "color": [
-                    255,
-                    255,
-                    0,
-                    150
-                  ],
-                  "width": 1,
-                  "style": "esriSLSSolid"
-                },
-                "style": "esriSFSSolid"
-              }
-            }
-          }
-        }
-      },
-      "label": "Map",
-      "useDataSources": []
-    },
     "widget_8": {
       "uri": "widgets/common/image/",
       "version": "1.22.0",
@@ -2108,41 +1819,6 @@
       },
       "id": "widget_10",
       "label": "Text"
-    },
-    "widget_17": {
-      "uri": "widgets/common/controller/",
-      "version": "1.22.0",
-      "config": {
-        "behavior": {
-          "onlyOpenOne": true,
-          "openStarts": [],
-          "displayType": "STACK",
-          "vertical": false,
-          "size": {},
-          "alignment": "start"
-        },
-        "appearance": {
-          "space": 0,
-          "advanced": false,
-          "card": {
-            "showLabel": false,
-            "labelGrowth": 10,
-            "avatar": {
-              "type": "primary",
-              "size": "default",
-              "shape": "circle"
-            }
-          }
-        }
-      },
-      "id": "widget_17",
-      "layouts": {
-        "controller": {
-          "MEDIUM": "layout_40",
-          "SMALL": "layout_50"
-        }
-      },
-      "label": "Widget Controller"
     },
     "widget_20": {
       "uri": "widgets/common/image/",
@@ -2336,58 +2012,6 @@
       },
       "label": "Sidebar 4"
     },
-    "widget_27": {
-      "uri": "widgets/common/navigator/",
-      "version": "1.22.0",
-      "config": {
-        "data": {
-          "type": "AUTO",
-          "views": []
-        },
-        "display": {
-          "advanced": true,
-          "vertical": false,
-          "type": "nav",
-          "navStyle": "default",
-          "standard": {
-            "scrollable": true,
-            "textAlign": "center",
-            "gap": "0px",
-            "showText": false,
-            "showIcon": true,
-            "iconPosition": "start"
-          },
-          "variant": {
-            "root": {
-              "bg": "var(--primary-600)"
-            },
-            "item": {
-              "default": {
-                "icon": {
-                  "size": "16px",
-                  "color": "var(--light)"
-                }
-              },
-              "active": {
-                "icon": {
-                  "size": "16px",
-                  "color": "var(--light)"
-                },
-                "bg": "var(--primary-500)"
-              },
-              "hover": {
-                "icon": {
-                  "size": "16px",
-                  "color": "var(--primary-200)"
-                }
-              }
-            }
-          }
-        }
-      },
-      "id": "widget_27",
-      "label": "Views Navigation 2"
-    },
     "widget_28": {
       "uri": "widgets/layout/sidebar/",
       "version": "1.22.0",
@@ -2536,65 +2160,13 @@
       },
       "label": "Sidebar 6"
     },
-    "widget_30": {
-      "uri": "widgets/common/navigator/",
-      "version": "1.22.0",
-      "config": {
-        "data": {
-          "type": "AUTO",
-          "section": "section_1",
-          "views": []
-        },
-        "display": {
-          "advanced": true,
-          "vertical": false,
-          "type": "nav",
-          "navStyle": "default",
-          "standard": {
-            "scrollable": true,
-            "textAlign": "center",
-            "gap": "0px",
-            "showText": false,
-            "showIcon": true,
-            "iconPosition": "start"
-          },
-          "variant": {
-            "root": {
-              "bg": "var(--primary-600)"
-            },
-            "item": {
-              "default": {
-                "icon": {
-                  "color": "var(--light)",
-                  "size": "16px"
-                }
-              },
-              "active": {
-                "icon": {
-                  "size": "16px",
-                  "color": "var(--light)"
-                },
-                "bg": "var(--primary-500)"
-              },
-              "hover": {
-                "icon": {
-                  "size": "16px",
-                  "color": "var(--primary-200)"
-                }
-              }
-            }
-          }
-        }
-      },
-      "id": "widget_30",
-      "label": "Views Navigation 3"
-    },
     "widget_31": {
       "uri": "widgets/common/text/",
       "version": "1.22.0",
       "label": "Text 5",
       "config": {
         "text": "<p>Ocean Networks Canada - Observatory Locations</p>",
+        "placeholder": "Double click to edit text",
         "style": {
           "wrap": true
         }
@@ -2607,6 +2179,7 @@
       "label": "Map Title",
       "config": {
         "text": "<p><span style=\"font-size: 20px; font-family: &quot;Avenir Next&quot;; color: var(--light-300);\">Operations Web Map - WCDBO﻿</span></p>",
+        "placeholder": "<h1>Double click to edit text</h1>",
         "style": {
           "wrap": true
         }
@@ -2696,6 +2269,21 @@
           "LARGE": "layout_73"
         }
       },
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_4",
+          "mainDataSourceId": "dataSource_4"
+        }
+      ],
+      "style": {
+        "border": {
+          "color": null,
+          "type": "solid",
+          "width": "2px"
+        },
+        "borderRadius": null
+      },
+      "enableDataAction": true,
       "dataActions": {
         "showOnMap": {
           "config": {
@@ -2762,22 +2350,7 @@
             }
           }
         }
-      },
-      "useDataSources": [
-        {
-          "dataSourceId": "dataSource_4",
-          "mainDataSourceId": "dataSource_4"
-        }
-      ],
-      "style": {
-        "border": {
-          "color": null,
-          "type": "solid",
-          "width": "2px"
-        },
-        "borderRadius": null
-      },
-      "enableDataAction": true
+      }
     },
     "widget_70": {
       "uri": "widgets/common/add-data/",
@@ -3299,72 +2872,6 @@
       },
       "id": "widget_78",
       "dataActions": {
-        "showOnMap": {
-          "config": {
-            "isUseCustomSymbol": true,
-            "isOperationalLayer": true,
-            "symbolOption": {
-              "pointSymbol": {
-                "type": "esriSMS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "angle": 0,
-                "xoffset": 0,
-                "yoffset": 0,
-                "size": 12,
-                "style": "esriSMSCircle",
-                "outline": {
-                  "type": "esriSLS",
-                  "color": [
-                    255,
-                    255,
-                    0,
-                    150
-                  ],
-                  "width": 1,
-                  "style": "esriSLSSolid"
-                }
-              },
-              "polylineSymbol": {
-                "type": "esriSLS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "width": 0.75,
-                "style": "esriSLSSolid"
-              },
-              "polygonSymbol": {
-                "type": "esriSFS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "outline": {
-                  "type": "esriSLS",
-                  "color": [
-                    255,
-                    255,
-                    0,
-                    150
-                  ],
-                  "width": 1,
-                  "style": "esriSLSSolid"
-                },
-                "style": "esriSFSSolid"
-              }
-            }
-          },
-          "enabled": true
-        },
         "setFilter": {
           "enabled": true
         },
@@ -3372,9 +2879,6 @@
           "actions": {
             "widget_67": {
               "enabled": true
-            },
-            "widget_7": {
-              "enabled": false
             }
           }
         }
@@ -4808,6 +4312,7 @@
       "label": "Precision Quick Ref",
       "config": {
         "text": "<p><strong style=\"color: var(--dark-100); font-size: 14px;\">Coordinate Precision Quick Reference</strong></p><p><strong style=\"color: var(--dark-100); font-size: 14px;\">------------------------------------------------------------------------------</strong></p><p><strong style=\"color: var(--dark-100); font-size: 12px;\">DDM</strong><span style=\"color: var(--dark-100); font-size: 12px;\">: 4 decimal (</span><em style=\"color: var(--dark-100); font-size: 12px;\">49° 00.XXXX N</em><span style=\"color: var(--dark-100); font-size: 12px;\">) ≈ 10–20 cm on the ground</span></p><p><strong style=\"color: var(--dark-100); font-size: 12px;\">DD:</strong><span style=\"color: var(--dark-100); font-size: 12px;\">     5 decimal (</span><em style=\"color: var(--dark-100); font-size: 12px;\">49.XXXXX° N</em><span style=\"color: var(--dark-100); font-size: 12px;\">) ≈ 1.1 m</span></p><p><strong style=\"color: var(--dark-100); font-size: 12px;\">DMS</strong><span style=\"color: var(--dark-100); font-size: 12px;\">:  2 decimal (</span><em style=\"color: var(--dark-100); font-size: 12px;\">49° 00' 00.XX\" N)</em><span style=\"color: var(--dark-100); font-size: 12px;\"> ≈ 0.3 m</span></p><p><br></p><p><span style=\"color: var(--dark-100); font-size: 12px;\">Values are approximate, based on ~47°N to 49°N.</span></p>",
+        "placeholder": "Double click to edit text",
         "style": {
           "wrap": true
         },
@@ -4976,73 +4481,6 @@
         ]
       },
       "id": "widget_110",
-      "dataActions": {
-        "showOnMap": {
-          "config": {
-            "isUseCustomSymbol": true,
-            "isOperationalLayer": true,
-            "symbolOption": {
-              "pointSymbol": {
-                "type": "esriSMS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "angle": 0,
-                "xoffset": 0,
-                "yoffset": 0,
-                "size": 12,
-                "style": "esriSMSCircle",
-                "outline": {
-                  "type": "esriSLS",
-                  "color": [
-                    255,
-                    255,
-                    0,
-                    150
-                  ],
-                  "width": 1,
-                  "style": "esriSLSSolid"
-                }
-              },
-              "polylineSymbol": {
-                "type": "esriSLS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "width": 0.75,
-                "style": "esriSLSSolid"
-              },
-              "polygonSymbol": {
-                "type": "esriSFS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "outline": {
-                  "type": "esriSLS",
-                  "color": [
-                    255,
-                    255,
-                    0,
-                    150
-                  ],
-                  "width": 1,
-                  "style": "esriSLSSolid"
-                },
-                "style": "esriSFSSolid"
-              }
-            }
-          }
-        }
-      },
       "useDataSourcesEnabled": true,
       "layouts": {
         "DEFAULT": {
@@ -5075,6 +4513,7 @@
       "label": "Text - DI and DC",
       "config": {
         "text": "<p><span style=\"font-size: 13px; color: var(--dark-800);\">﻿DI </span><exp data-uniqueid=\"d59386d0_0b69_1b82_9a87_71167be8d5ee\" data-dsid=\"dataSource_4-ONC_Instruments_8313\" data-expression=\"%7B%22name%22%3A%22%7BDevice%20ID%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BDevice%20ID%7D%22%2C%22dataSourceId%22%3A%22dataSource_4-ONC_Instruments_8313%22%2C%22jimuFieldName%22%3A%22deviceid%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">{Device ID}</span>﻿</exp> - <exp data-uniqueid=\"a8599b3a_6c38_4b09_1e57_b8dcc0c9a68a\" data-dsid=\"dataSource_4-ONC_Instruments_8313\" data-expression=\"%7B%22name%22%3A%22%7BDevice%20Category%20Name%7D%22%2C%22parts%22%3A%5B%7B%22type%22%3A%22FIELD%22%2C%22exp%22%3A%22%7BDevice%20Category%20Name%7D%22%2C%22dataSourceId%22%3A%22dataSource_4-ONC_Instruments_8313%22%2C%22jimuFieldName%22%3A%22devicecategoryname%22%2C%22isFromRepeatedDataSourceContext%22%3Atrue%7D%5D%7D\">﻿<span contenteditable=\"false\">{Device Category Name}</span>﻿</exp>&nbsp;&nbsp;</p>",
+        "placeholder": "<p><span style=\"font-size: 13px;color: var(--dark-800);\">Lorem ipsum dolor sit amet</span></p>",
         "style": {
           "verticalAlign": "start",
           "wrap": true,
@@ -5148,6 +4587,7 @@
       "label": "Title",
       "config": {
         "text": "<p style=\"text-align: center;\"><span style=\"font-size: 18px;\">﻿</span></p><p style=\"text-align: center; line-height: 1;\"><span style=\"font-size: 18px;\">﻿Devices in View</span></p>",
+        "placeholder": "<p style=\"text-align: center;\"><span style=\"font-size: 18px;\">Double click to edit text</span></p>",
         "style": {
           "wrap": true
         }
@@ -5546,6 +4986,7 @@
       "label": "Tooltip",
       "config": {
         "text": "<p><span style=\"color: var(--primary-400); font-size: 12px;\">﻿</span><strong style=\"color: var(--primary-400); font-size: 12px;\">Truncate and Replace:</strong><span style=\"color: var(--primary-400); font-size: 12px;\"> Deletes all existing cast stations in the layer and replaces them with your uploaded CSV. </span></p><p><br></p><p><strong style=\"color: var(--primary-400); font-size: 12px;\">﻿Append:</strong><span style=\"color: var(--primary-400); font-size: 12px;\"> Adds new cast stations from your CSV while checking for duplicates so existing stations are not duplicated.</span></p>",
+        "placeholder": "Double click to edit text",
         "style": {
           "wrap": true,
           "verticalAlignment": "top"
@@ -5568,7 +5009,7 @@
         "tooltip": true,
         "templateFilter": false,
         "liveDataEditing": false,
-        "initialReshapeMode": true,
+        "initialReshapeMode": false,
         "relatedRecords": false,
         "description": "",
         "noDataMessage": "",
@@ -5838,83 +5279,16 @@
           "mainDataSourceId": "dataSource_4-1a238955928-layer-13",
           "rootDataSourceId": "dataSource_4"
         }
-      ],
-      "dataActions": {
-        "showOnMap": {
-          "config": {
-            "isUseCustomSymbol": true,
-            "isOperationalLayer": true,
-            "symbolOption": {
-              "pointSymbol": {
-                "type": "esriSMS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "angle": 0,
-                "xoffset": 0,
-                "yoffset": 0,
-                "size": 12,
-                "style": "esriSMSCircle",
-                "outline": {
-                  "type": "esriSLS",
-                  "color": [
-                    255,
-                    255,
-                    0,
-                    150
-                  ],
-                  "width": 1,
-                  "style": "esriSLSSolid"
-                }
-              },
-              "polylineSymbol": {
-                "type": "esriSLS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "width": 0.75,
-                "style": "esriSLSSolid"
-              },
-              "polygonSymbol": {
-                "type": "esriSFS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "outline": {
-                  "type": "esriSLS",
-                  "color": [
-                    255,
-                    255,
-                    0,
-                    150
-                  ],
-                  "width": 1,
-                  "style": "esriSLSSolid"
-                },
-                "style": "esriSFSSolid"
-              }
-            }
-          }
-        }
-      }
+      ]
     },
-    "widget_135": {
+    "widget_136": {
       "uri": "widgets/hide-add-data/",
       "version": "1.22.0",
-      "label": "Hide Add Data",
+      "label": "Hide Add Data 2",
       "config": {
         "exampleConfigProperty": "test"
       },
-      "id": "widget_135"
+      "id": "widget_136"
     }
   },
   "widgetsManifest": {},
@@ -6254,66 +5628,6 @@
         }
       ]
     },
-    "messageConfig_7": {
-      "id": "messageConfig_7",
-      "widgetId": "widget_27",
-      "messageType": "VIEW_CHANGE",
-      "actions": [
-        {
-          "actionId": "widget_25-openSidebar-1727250010394",
-          "widgetId": "widget_25",
-          "messageWidgetId": "widget_27",
-          "actionName": "openSidebar",
-          "description": null,
-          "version": "1.16.0"
-        }
-      ]
-    },
-    "messageConfig_8": {
-      "id": "messageConfig_8",
-      "widgetId": "widget_27",
-      "messageType": "BUTTON_CLICK",
-      "actions": [
-        {
-          "actionId": "widget_25-toggleSidebar-1727250054092",
-          "widgetId": "widget_25",
-          "messageWidgetId": "widget_27",
-          "actionName": "toggleSidebar",
-          "description": null,
-          "version": "1.16.0"
-        }
-      ]
-    },
-    "messageConfig_9": {
-      "id": "messageConfig_9",
-      "widgetId": "widget_30",
-      "messageType": "VIEW_CHANGE",
-      "actions": [
-        {
-          "actionId": "widget_28-openSidebar-1727251117144",
-          "widgetId": "widget_28",
-          "messageWidgetId": "widget_30",
-          "actionName": "openSidebar",
-          "description": null,
-          "version": "1.16.0"
-        }
-      ]
-    },
-    "messageConfig_10": {
-      "id": "messageConfig_10",
-      "widgetId": "widget_30",
-      "messageType": "BUTTON_CLICK",
-      "actions": [
-        {
-          "actionId": "widget_28-toggleSidebar-1727251121594",
-          "widgetId": "widget_28",
-          "messageWidgetId": "widget_30",
-          "actionName": "toggleSidebar",
-          "description": null,
-          "version": "1.16.0"
-        }
-      ]
-    },
     "messageConfig_11": {
       "id": "messageConfig_11",
       "messageType": "DATA_RECORDS_SELECTION_CHANGE",
@@ -6583,7 +5897,7 @@
       "LARGE": "layout_3"
     },
     "height": {
-      "LARGE": 60
+      "LARGE": 57
     },
     "backgroundColor": "var(--primary-600)"
   },
@@ -6602,16 +5916,9 @@
     }
   },
   "useAutoSortInFixedLayout": true,
-  "publishTimestamp": 1796689080275,
+  "publishTimestamp": 1731483829185,
   "attributes": {
-    "portalUrl": "https://UVGeog.maps.arcgis.com",
-    "isWebTier": false,
-    "clientId": "",
-    "express": false,
-    "title": "ONC Ops Map - WCDBO (Dev. Ed.)",
-    "description": "",
-    "type": "Web Experience",
-    "thumbnail": null
+    "portalUrl": "https://UVGeog.maps.arcgis.com"
   },
   "sharedThemeVariables": {
     "header": {},
@@ -6870,7 +6177,7 @@
       "isOutputFromWidget": true
     }
   },
-  "timestamp": "1796689078079",
+  "timestamp": "1796691315054",
   "mainLocale": "en",
   "utilities": {
     "utility_1": {
