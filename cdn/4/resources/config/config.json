@@ -1138,7 +1138,8 @@
             },
             "vCenter": false,
             "hCenter": false
-          }
+          },
+          "isPending": true
         }
       },
       "type": "FIXED",
@@ -2341,7 +2342,6 @@
       "config": {
         "data": {
           "type": "AUTO",
-          "section": "section_1",
           "views": []
         },
         "display": {
@@ -6869,7 +6869,7 @@
       "isOutputFromWidget": true
     }
   },
-  "timestamp": "1796677640237",
+  "timestamp": "1796689078079",
   "mainLocale": "en",
   "utilities": {
     "utility_1": {

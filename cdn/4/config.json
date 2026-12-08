@@ -1138,7 +1138,8 @@
             },
             "vCenter": false,
             "hCenter": false
-          }
+          },
+          "isPending": true
         }
       },
       "type": "FIXED",
@@ -2341,7 +2342,6 @@
       "config": {
         "data": {
           "type": "AUTO",
-          "section": "section_1",
           "views": []
         },
         "display": {
@@ -6602,11 +6602,11 @@
     }
   },
   "useAutoSortInFixedLayout": true,
-  "publishTimestamp": 1796678474433,
+  "publishTimestamp": 1796689080275,
   "attributes": {
     "portalUrl": "https://UVGeog.maps.arcgis.com",
     "isWebTier": false,
-    "clientId": "XLFL3mndKydD6w3O",
+    "clientId": "",
     "express": false,
     "title": "ONC Ops Map - WCDBO (Dev. Ed.)",
     "description": "",
@@ -6870,7 +6870,7 @@
       "isOutputFromWidget": true
     }
   },
-  "timestamp": "1796677640237",
+  "timestamp": "1796689078079",
   "mainLocale": "en",
   "utilities": {
     "utility_1": {
